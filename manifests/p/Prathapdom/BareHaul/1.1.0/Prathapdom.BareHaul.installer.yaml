@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Prathapdom.BareHaul
+PackageVersion: 1.1.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: BareHaul.exe
+  PortableCommandAlias: barehaul
+MinimumOSVersion: 10.0.17763.0
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/Prathapdom/TDownloadManager/releases/download/v1.1.0/BareHaul-1.1.0-win-x64.zip
+  InstallerSha256: 59651FA05C6B201D91D33385014E7347D2E0C4B47D6AF3208B2D38BB037D9BFE
+ManifestType: installer
+ManifestVersion: 1.28.0

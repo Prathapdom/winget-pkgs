@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
+
+PackageIdentifier: Prathapdom.BareHaul
+PackageVersion: 1.1.0
+PackageLocale: en-US
+Publisher: Prathap Dominicsavio
+PublisherUrl: https://github.com/Prathapdom
+PublisherSupportUrl: https://github.com/Prathapdom/TDownloadManager/issues
+PrivacyUrl: https://github.com/Prathapdom/TDownloadManager/blob/main/PRIVACY.md
+Author: Prathap Dominicsavio
+PackageName: BareHaul Download Manager
+PackageUrl: https://github.com/Prathapdom/TDownloadManager
+License: MIT
+LicenseUrl: https://github.com/Prathapdom/TDownloadManager/blob/HEAD/LICENSE
+ShortDescription: Fast native download manager with Tor and BitTorrent support.
+Tags:
+- download-manager
+- downloader
+- tor
+- bittorrent
+- magnet
+ReleaseNotesUrl: https://github.com/Prathapdom/TDownloadManager/releases/tag/v1.1.0
+ManifestType: defaultLocale
+ManifestVersion: 1.28.0
