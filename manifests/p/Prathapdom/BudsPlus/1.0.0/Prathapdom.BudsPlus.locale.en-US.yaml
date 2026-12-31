@@ -1,4 +1,4 @@
-# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.28.0.schema.json
 
 PackageIdentifier: Prathapdom.BudsPlus
 PackageVersion: 1.0.0
@@ -6,12 +6,14 @@ PackageLocale: en-US
 Publisher: Prathap Dominicsavio
 PublisherUrl: https://github.com/Prathapdom
 PublisherSupportUrl: https://github.com/Prathapdom/BudsPlusWindows/issues
+PrivacyUrl: https://github.com/Prathapdom/BudsPlusWindows/blob/main/PRIVACY.md
 Author: Prathap Dominicsavio
 PackageName: BudsPlus
 PackageUrl: https://github.com/Prathapdom/BudsPlusWindows
 License: AGPL-3.0
 LicenseUrl: https://github.com/Prathapdom/BudsPlusWindows/blob/HEAD/LICENSE
 ShortDescription: Native Windows app to control Nothing and CMF earbuds and headphones.
+Description: BudsPlus controls Nothing and CMF earbuds and headphones over Bluetooth. It is an unofficial app and is not affiliated with or endorsed by Nothing Technology Limited.
 Tags:
 - nothing
 - cmf
@@ -21,4 +23,4 @@ Tags:
 - equalizer
 ReleaseNotesUrl: https://github.com/Prathapdom/BudsPlusWindows/releases/tag/v1.0.0
 ManifestType: defaultLocale
-ManifestVersion: 1.12.0
+ManifestVersion: 1.28.0
